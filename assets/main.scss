@@ -45,10 +45,10 @@ strong, b { font-weight: 700; }
   margin: -4px 12px 0 0;
 }
 .intro-logo {
-  height: 64px;
-  width: 64px;
-  vertical-align: middle;
-  margin: -8px 18px 0 0;
+  display: block;
+  height: 72px;
+  width: 72px;
+  margin: 0 auto 18px;
 }
 .site-nav { line-height: 70px; }
 .site-nav .page-link {
