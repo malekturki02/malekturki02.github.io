@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{%- include admin.html -%}
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+
+  <header class="post-header">
+    <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
+    <p class="post-meta">
+      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
+        {{ page.date | date: "%b %-d, %Y" }}
+      </time>
+    </p>
+    <div class="admin-bar admin-only">
+      <a class="admin-btn" href="https://github.com/{{ site.github_repo }}/edit/main/{{ page.path }}" target="_blank" rel="noopener">Edit</a>
+      <a class="admin-btn admin-btn-danger" href="https://github.com/{{ site.github_repo }}/delete/main/{{ page.path }}" target="_blank" rel="noopener">Delete</a>
+    </div>
+  </header>
+
+  <div class="post-content e-content" itemprop="articleBody">
+    {{ content }}
+  </div>
+
+  {%- include comments.html -%}
+
+  <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
+</article>

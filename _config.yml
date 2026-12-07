@@ -6,3 +6,10 @@ theme: minima
 show_excerpts: true
 header_pages:
   - about.md
+github_repo: malekturki02/malekturki02.github.io
+
+# Comments (giscus). Filled in once Discussions are enabled on the repository.
+giscus:
+  repo_id: ""
+  category: ""
+  category_id: ""
