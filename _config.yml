@@ -1,0 +1,10 @@
+title: "Mixed Reality – HCI Blog"
+description: >-
+  My homework blog for IGD301 – Human-Computer Interaction for Mixed Reality (Télécom Paris / IP Paris).
+author: Malek Turki
+theme: minima
+show_excerpts: true
+header_pages:
+  - about.md
+plugins:
+  - jekyll-feed
