@@ -1,4 +1,4 @@
-{%- if site.giscus.repo_id -%}
+{%- if site.giscus.repo_id and site.giscus.repo_id != "" -%}
 <section class="comments">
   <h2>Comments</h2>
   <script src="https://giscus.app/client.js"
