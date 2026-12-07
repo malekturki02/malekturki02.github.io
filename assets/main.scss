@@ -1,0 +1,95 @@
+---
+---
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;700&display=swap');
+
+// Palette
+$pink:        #e75480;
+$pink-soft:   #ffd6e7;
+$pink-pale:   #fff5f9;
+$lavender:    #c9b6f2;
+$plum:        #6d3b5c;
+
+$base-font-family: 'Quicksand', -apple-system, 'Segoe UI', sans-serif;
+$text-color:       #4a3a44;
+$background-color: $pink-pale;
+$brand-color:      $pink;
+$grey-color:       #b08aa0;
+$content-width:    820px;
+
+@import "minima";
+
+body {
+  background: linear-gradient(180deg, $pink-pale 0%, #fdf0ff 100%) fixed;
+}
+
+// Header
+.site-header {
+  border-top: none;
+  border-bottom: none;
+  background: linear-gradient(90deg, $pink-soft, $lavender);
+  box-shadow: 0 4px 18px rgba(231, 84, 128, .18);
+}
+.site-title, .site-title:visited {
+  font-family: 'Pacifico', cursive;
+  font-weight: 400;
+  color: $plum;
+  letter-spacing: .5px;
+}
+.site-title::before { content: "✿ "; color: $pink; }
+.site-nav .page-link {
+  color: $plum;
+  font-weight: 700;
+  &:hover { color: $pink; text-decoration: none; }
+}
+
+// Headings
+h1, h2, h3, .post-title, .page-heading, .post-list-heading {
+  color: $plum;
+  font-weight: 700;
+}
+.post-title, .page-heading { font-family: 'Pacifico', cursive; font-weight: 400; }
+h2::before { content: "♡ "; color: $pink; }
+.post-list-heading::before { content: ""; }
+
+a { color: $pink; }
+a:hover { color: darken($pink, 12%); }
+
+// Home banner
+.hero {
+  text-align: center;
+  padding: 36px 20px;
+  margin-bottom: 30px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, $pink-soft, #f3e8ff);
+  box-shadow: 0 6px 24px rgba(201, 182, 242, .35);
+  h1 { font-family: 'Pacifico', cursive; font-weight: 400; font-size: 2.4rem; margin-bottom: 6px; }
+  p  { margin: 0; color: $plum; }
+  .sparkles { font-size: 1.6rem; letter-spacing: 8px; }
+}
+
+// Post list as cards
+.post-list > li {
+  background: #fff;
+  border-radius: 18px;
+  padding: 18px 22px;
+  border: 2px solid $pink-soft;
+  box-shadow: 0 4px 14px rgba(231, 84, 128, .10);
+  transition: transform .15s ease, box-shadow .15s ease;
+  &:hover { transform: translateY(-3px); box-shadow: 0 8px 22px rgba(231, 84, 128, .22); }
+}
+.post-link { font-weight: 700; }
+.post-meta { color: $grey-color; }
+
+// Post body
+.post-content img { border-radius: 16px; box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+blockquote { border-left: 4px solid $pink; background: #fff; border-radius: 0 12px 12px 0; padding: 10px 16px; color: $plum; }
+code, pre { background: #fff0f6; border-color: $pink-soft; border-radius: 8px; }
+
+// Footer
+.site-footer {
+  border-top: none;
+  background: linear-gradient(90deg, $lavender, $pink-soft);
+  color: $plum;
+  .footer-heading { font-family: 'Pacifico', cursive; font-weight: 400; color: $plum; }
+  a { color: $plum; }
+}
