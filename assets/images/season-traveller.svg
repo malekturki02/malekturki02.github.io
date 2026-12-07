@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" font-family="Lato, Segoe UI, sans-serif">
+  <style>text{paint-order:stroke;stroke:#fbf8f6;stroke-width:4px;stroke-linejoin:round}</style>
+  <rect width="820" height="360" fill="#fbf8f6"/>
+  <text x="200" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#4b2e39">The hardware</text>
+  <text x="610" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#4b2e39">The four seasons</text>
+  <line x1="400" y1="20" x2="400" y2="340" stroke="#ecd9dc" stroke-width="2"/>
+
+  <!-- head side view -->
+  <path d="M120 120 q 0 -70 80 -70 q 80 0 80 75 l 0 60 q 0 40 -30 55 l -20 10 l 0 50 l -60 0 l 0 -40 q -50 -20 -50 -80 z" fill="#ecd9dc"/>
+  <!-- HMD -->
+  <rect x="215" y="105" width="95" height="55" rx="10" fill="#4b2e39"/>
+  <rect x="150" y="118" width="70" height="12" rx="5" fill="#4b2e39"/>
+  <text x="262" y="138" text-anchor="middle" font-size="12" fill="#fbf8f6" style="stroke:none">Gear VR</text>
+  <!-- fans under HMD -->
+  <circle cx="250" cy="178" r="11" fill="none" stroke="#b76e79" stroke-width="3"/>
+  <circle cx="280" cy="178" r="11" fill="none" stroke="#b76e79" stroke-width="3"/>
+  <path d="M300 182 q 20 -6 40 0 M300 192 q 20 -6 40 0" stroke="#b76e79" stroke-width="2" fill="none"/>
+  <!-- scent -->
+  <rect x="228" y="200" width="40" height="18" rx="4" fill="#b76e79"/>
+  <path d="M268 206 q 15 -10 30 0 q 15 10 30 0" stroke="#b76e79" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
+  <!-- neck peltier -->
+  <rect x="135" y="215" width="22" height="34" rx="4" fill="#c27a3a"/>
+
+  <text x="30" y="300" font-size="13" fill="#4b2e39"><tspan font-weight="bold" fill="#b76e79">Wind:</tspan> small fans under the headset</text>
+  <text x="30" y="320" font-size="13" fill="#4b2e39"><tspan font-weight="bold" fill="#b76e79">Smell:</tspan> micro air-pumps release scents</text>
+  <text x="30" y="340" font-size="13" fill="#4b2e39"><tspan font-weight="bold" fill="#c27a3a">Heat / cold:</tspan> Peltier element on the neck</text>
+
+  <!-- seasons table -->
+  <g font-size="14" fill="#4b2e39">
+    <text x="440" y="80" font-weight="bold" fill="#b76e79">Season</text>
+    <text x="545" y="80" font-weight="bold" fill="#b76e79">Smell</text>
+    <text x="645" y="80" font-weight="bold" fill="#b76e79">Wind</text>
+    <text x="730" y="80" font-weight="bold" fill="#b76e79">Thermal</text>
+    <line x1="430" y1="92" x2="800" y2="92" stroke="#ecd9dc" stroke-width="2"/>
+    <text x="440" y="130" font-family="Georgia, serif" font-size="18">Spring</text><text x="545" y="130">Jasmine</text><text x="645" y="130">Medium</text><text x="730" y="130">None</text>
+    <line x1="430" y1="150" x2="800" y2="150" stroke="#ecd9dc"/>
+    <text x="440" y="185" font-family="Georgia, serif" font-size="18">Summer</text><text x="545" y="185">Lemon</text><text x="645" y="185">Mild</text><text x="730" y="185" fill="#c27a3a">Heating</text>
+    <line x1="430" y1="205" x2="800" y2="205" stroke="#ecd9dc"/>
+    <text x="440" y="240" font-family="Georgia, serif" font-size="18">Autumn</text><text x="545" y="240">Cinnamon</text><text x="645" y="240">Strong</text><text x="730" y="240">None</text>
+    <line x1="430" y1="260" x2="800" y2="260" stroke="#ecd9dc"/>
+    <text x="440" y="295" font-family="Georgia, serif" font-size="18">Winter</text><text x="545" y="295">Mint</text><text x="645" y="295">Medium</text><text x="730" y="295" fill="#4a7aa8">Cooling</text>
+  </g>
+</svg>

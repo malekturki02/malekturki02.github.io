@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" font-family="Lato, Segoe UI, sans-serif">
+  <style>text{paint-order:stroke;stroke:#fbf8f6;stroke-width:4px;stroke-linejoin:round}</style>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4b2e39"/></marker>
+    <marker id="ar2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b76e79"/></marker>
+  </defs>
+  <rect width="820" height="360" fill="#fbf8f6"/>
+  <text x="200" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#4b2e39">What the user sees (VR)</text>
+  <text x="610" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#4b2e39">What really happens</text>
+  <line x1="400" y1="20" x2="400" y2="340" stroke="#ecd9dc" stroke-width="2"/>
+
+  <!-- left: desk with 3 virtual cubes -->
+  <rect x="40" y="90" width="320" height="170" rx="6" fill="#ecd9dc"/>
+  <text x="50" y="110" font-size="12" fill="#9a8a8e">desk</text>
+  <rect x="80" y="140" width="50" height="50" fill="#b76e79" fill-opacity="0.35" stroke="#b76e79" stroke-width="2"/>
+  <rect x="175" y="140" width="50" height="50" fill="#b76e79" fill-opacity="0.35" stroke="#b76e79" stroke-width="2"/>
+  <rect x="270" y="140" width="50" height="50" fill="#b76e79" stroke="#4b2e39" stroke-width="2"/>
+  <text x="200" y="215" text-anchor="middle" font-size="12" fill="#4b2e39">3 virtual cubes</text>
+  <!-- virtual hand -->
+  <ellipse cx="295" cy="290" rx="18" ry="24" fill="#4b2e39"/>
+  <path d="M290 265 L 295 198" stroke="#b76e79" stroke-width="2.5" stroke-dasharray="5 4" fill="none" marker-end="url(#ar2)"/>
+  <text x="200" y="330" text-anchor="middle" font-size="13" fill="#4b2e39">"I'm reaching for the <tspan font-weight="bold">right</tspan> cube"</text>
+
+  <!-- right: one real cube -->
+  <rect x="450" y="90" width="320" height="170" rx="6" fill="#ecd9dc"/>
+  <text x="460" y="110" font-size="12" fill="#9a8a8e">desk</text>
+  <rect x="585" y="140" width="50" height="50" fill="#4b2e39"/>
+  <text x="570" y="170" text-anchor="end" font-size="12" fill="#4b2e39">only 1 real cube</text>
+  <ellipse cx="640" cy="290" rx="18" ry="24" fill="#4b2e39"/>
+  <path d="M636 265 Q 630 230 612 198" stroke="#4b2e39" stroke-width="2.5" stroke-dasharray="5 4" fill="none" marker-end="url(#ar)"/>
+  <text x="610" y="320" text-anchor="middle" font-size="13" fill="#4b2e39">the virtual hand is shifted slightly,</text>
+  <text x="610" y="338" text-anchor="middle" font-size="13" fill="#4b2e39">so the real hand ends on the real cube</text>
+</svg>
