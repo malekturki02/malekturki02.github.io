@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" font-family="Lato, Segoe UI, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4b2e39"/>
+    </marker>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#ecd9dc" stop-opacity="0"/>
+      <stop offset="1" stop-color="#b76e79" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="820" height="400" fill="#fbf8f6"/>
+  <text x="205" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#4b2e39">Without protection</text>
+  <text x="615" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#4b2e39">With my solution</text>
+  <line x1="410" y1="20" x2="410" y2="380" stroke="#ecd9dc" stroke-width="2"/>
+
+  <!-- ===== LEFT ===== -->
+  <rect x="30" y="55" width="350" height="300" fill="#fff" stroke="#4b2e39" stroke-width="3"/>
+  <!-- furniture -->
+  <rect x="330" y="120" width="30" height="120" fill="#4b2e39"/>
+  <text x="322" y="112" font-size="12" fill="#4b2e39">TV</text>
+  <rect x="50" y="300" width="130" height="40" rx="6" fill="#c9b8bd"/>
+  <text x="115" y="325" text-anchor="middle" font-size="12" fill="#4b2e39">sofa</text>
+  <g stroke="#9a8a8e" stroke-width="2"><line x1="250" y1="300" x2="370" y2="300"/><line x1="250" y1="315" x2="370" y2="315"/><line x1="250" y1="330" x2="370" y2="330"/><line x1="250" y1="345" x2="370" y2="345"/></g>
+  <text x="345" y="294" text-anchor="middle" font-size="12" fill="#9a8a8e">stairs</text>
+  <!-- boundary drawn too big -->
+  <rect x="70" y="80" width="250" height="200" fill="none" stroke="#b76e79" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="76" y="97" font-size="12" fill="#b76e79">boundary (drawn badly)</text>
+  <!-- user path -->
+  <circle cx="160" cy="180" r="20" fill="#4b2e39"/>
+  <rect x="148" y="162" width="24" height="9" rx="3" fill="#b76e79"/>
+  <path d="M182 180 L 322 180" stroke="#4b2e39" stroke-width="2.5" stroke-dasharray="5 5" fill="none" marker-end="url(#ar)"/>
+  <text x="185" y="170" font-size="12" fill="#4b2e39">runs to dodge</text>
+  <g transform="translate(318,180)" stroke="#a3434f" stroke-width="3"><line x1="-9" y1="-9" x2="9" y2="9"/><line x1="9" y1="-9" x2="-9" y2="9"/></g>
+  <text x="200" y="225" font-size="13" font-weight="bold" fill="#a3434f">hits the TV / wall</text>
+  <text x="200" y="243" font-size="12" font-style="italic" fill="#9a8a8e">grid warning ignored</text>
+
+  <!-- ===== RIGHT ===== -->
+  <rect x="440" y="55" width="350" height="300" fill="#fff" stroke="#4b2e39" stroke-width="3"/>
+  <rect x="740" y="120" width="30" height="120" fill="#4b2e39"/>
+  <text x="732" y="112" font-size="12" fill="#4b2e39">TV</text>
+  <rect x="460" y="300" width="130" height="40" rx="6" fill="#c9b8bd"/>
+  <text x="525" y="325" text-anchor="middle" font-size="12" fill="#4b2e39">sofa</text>
+  <g stroke="#9a8a8e" stroke-width="2"><line x1="660" y1="300" x2="780" y2="300"/><line x1="660" y1="315" x2="780" y2="315"/><line x1="660" y1="330" x2="780" y2="330"/><line x1="660" y1="345" x2="780" y2="345"/></g>
+  <!-- automatic boundary from room scan -->
+  <rect x="480" y="75" width="230" height="210" fill="none" stroke="#4b2e39" stroke-width="2"/>
+  <text x="486" y="70" font-size="12" fill="#4b2e39">boundary from automatic room scan</text>
+  <!-- fade zone -->
+  <rect x="650" y="75" width="60" height="210" fill="url(#fade)"/>
+  <text x="636" y="100" font-size="11" fill="#b76e79" transform="rotate(90 636 100)">passthrough fades in</text>
+  <!-- user -->
+  <circle cx="575" cy="180" r="20" fill="#4b2e39"/>
+  <rect x="563" y="162" width="24" height="9" rx="3" fill="#b76e79"/>
+  <path d="M597 180 L 640 180" stroke="#4b2e39" stroke-width="2.5" stroke-dasharray="5 5" fill="none" marker-end="url(#ar)"/>
+  <line x1="648" y1="160" x2="648" y2="200" stroke="#4b2e39" stroke-width="3"/>
+  <text x="500" y="225" font-size="12" fill="#4b2e39">controllers vibrate</text>
+  <text x="500" y="241" font-size="12" fill="#4b2e39">more strongly as the</text>
+  <text x="500" y="257" font-size="12" fill="#4b2e39">user gets closer</text>
+  <text x="500" y="140" font-size="12" fill="#4b2e39">game keeps the action</text>
+  <text x="500" y="155" font-size="12" fill="#4b2e39">in the centre</text>
+</svg>

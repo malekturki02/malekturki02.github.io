@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" font-family="Lato, Segoe UI, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4b2e39"/>
+    </marker>
+    <marker id="ar2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b76e79"/>
+    </marker>
+  </defs>
+  <rect width="820" height="400" fill="#fbf8f6"/>
+
+  <!-- Panel titles -->
+  <text x="205" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#4b2e39">Without protection</text>
+  <text x="615" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#4b2e39">With my solution</text>
+  <line x1="410" y1="20" x2="410" y2="380" stroke="#ecd9dc" stroke-width="2"/>
+
+  <!-- ===== LEFT PANEL ===== -->
+  <rect x="30" y="55" width="350" height="300" fill="#fff" stroke="#4b2e39" stroke-width="3"/>
+  <rect x="180" y="352" width="70" height="6" fill="#fbf8f6"/>
+  <text x="215" y="378" text-anchor="middle" font-size="12" fill="#9a8a8e">door</text>
+  <rect x="80" y="95" width="230" height="190" fill="none" stroke="#b76e79" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="86" y="112" font-size="12" fill="#b76e79">play area (boundary)</text>
+
+  <!-- user -->
+  <path d="M150 175 A 55 55 0 0 1 230 150" fill="none" stroke="#b76e79" stroke-width="3" marker-end="url(#ar2)"/>
+  <text x="140" y="148" font-size="12" fill="#b76e79">arm swing</text>
+  <circle cx="195" cy="200" r="20" fill="#4b2e39"/>
+  <rect x="183" y="182" width="24" height="9" rx="3" fill="#b76e79"/>
+  <text x="195" y="240" text-anchor="middle" font-size="13" fill="#4b2e39">VR user</text>
+
+  <!-- bystander -->
+  <circle cx="215" cy="330" r="15" fill="#9a8a8e"/>
+  <path d="M215 312 L 222 225" stroke="#4b2e39" stroke-width="2.5" stroke-dasharray="5 5" fill="none" marker-end="url(#ar)"/>
+  <text x="240" y="335" font-size="13" fill="#4b2e39">bystander walks in</text>
+  <!-- collision mark -->
+  <g transform="translate(228,195)" stroke="#a3434f" stroke-width="3">
+    <line x1="-10" y1="-10" x2="10" y2="10"/><line x1="10" y1="-10" x2="-10" y2="10"/>
+  </g>
+  <text x="245" y="190" font-size="13" font-weight="bold" fill="#a3434f">collision</text>
+  <text x="42" y="304" font-size="12" fill="#9a8a8e" font-style="italic">user cannot see or hear them</text>
+
+  <!-- ===== RIGHT PANEL ===== -->
+  <rect x="440" y="55" width="350" height="300" fill="#fff" stroke="#4b2e39" stroke-width="3"/>
+  <rect x="590" y="352" width="70" height="6" fill="#fbf8f6"/>
+  <text x="625" y="378" text-anchor="middle" font-size="12" fill="#9a8a8e">door</text>
+  <rect x="490" y="95" width="230" height="190" fill="none" stroke="#b76e79" stroke-width="2" stroke-dasharray="8 6"/>
+
+  <!-- detection zone -->
+  <circle cx="605" cy="200" r="95" fill="#ecd9dc" fill-opacity="0.45" stroke="#b76e79" stroke-width="1.5"/>
+  <text x="605" y="122" text-anchor="middle" font-size="12" fill="#b76e79">detection zone</text>
+
+  <!-- user -->
+  <circle cx="605" cy="200" r="20" fill="#4b2e39"/>
+  <rect x="593" y="182" width="24" height="9" rx="3" fill="#b76e79"/>
+  <text x="605" y="240" text-anchor="middle" font-size="13" fill="#4b2e39">VR user</text>
+
+  <!-- bystander as outline -->
+  <circle cx="625" cy="300" r="15" fill="none" stroke="#b76e79" stroke-width="3" stroke-dasharray="4 3"/>
+  <text x="650" y="296" font-size="13" fill="#4b2e39">shown as outline</text>
+  <text x="650" y="312" font-size="13" fill="#4b2e39">inside VR</text>
+
+  <!-- feedback -->
+  <path d="M560 175 q -10 25 0 50" stroke="#4b2e39" stroke-width="2" fill="none"/>
+  <path d="M550 170 q -14 30 0 60" stroke="#4b2e39" stroke-width="2" fill="none"/>
+  <text x="458" y="160" font-size="12" fill="#4b2e39">vibration +</text>
+  <text x="458" y="175" font-size="12" fill="#4b2e39">spatial sound</text>
+  <text x="458" y="268" font-size="12" fill="#4b2e39">game pauses,</text>
+  <text x="458" y="283" font-size="12" fill="#4b2e39">user stops</text>
+  <!-- external LED -->
+  <circle cx="625" cy="186" r="4" fill="#e0a43a"/>
+  <text x="680" y="172" font-size="12" fill="#4b2e39">light on headset</text>
+  <text x="680" y="187" font-size="12" fill="#4b2e39">warns bystander</text>
+  <line x1="630" y1="186" x2="676" y2="182" stroke="#4b2e39" stroke-width="1"/>
+</svg>
