@@ -2,9 +2,9 @@
 layout: home
 ---
 
-<div class="hero">
-  <div class="sparkles">✨🌸✨</div>
-  <h1>Hi, I'm Malek!</h1>
-  <p>Welcome to my little corner of <strong>Virtual &amp; Augmented Reality</strong> 💕</p>
-  <p>Homework, experiments &amp; discoveries from <em>IGD301 – HCI for Mixed Reality</em> at Télécom Paris</p>
+<div class="intro">
+  <div class="kicker">IGD301 · Télécom Paris</div>
+  <h1>Malek in Mixed Reality</h1>
+  <p>A journal of my work in Human-Computer Interaction for Virtual and Augmented Reality: lecture essays, lab experiments and research notes.</p>
+  <div class="rule"></div>
 </div>
