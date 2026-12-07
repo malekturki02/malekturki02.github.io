@@ -66,7 +66,3 @@ Multiplying by `Time.deltaTime` keeps the rotation speed the same whatever the f
 In Play mode, the Game view shows the scene through the camera, with the red cube turning:
 
 ![The scene in Play mode, seen from the Game view](/assets/images/unity-game-view.jpg)
-
-## What comes next
-
-The editor, the project structure and a first script are now in place. The next step is to add XR support (the XR Plug-in Management and OpenXR packages) so that this same scene can be viewed from inside a headset rather than on a monitor.
