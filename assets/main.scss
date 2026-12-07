@@ -38,6 +38,18 @@ strong, b { font-weight: 700; }
   letter-spacing: .5px;
   color: $plum;
 }
+.site-logo {
+  height: 38px;
+  width: 38px;
+  vertical-align: middle;
+  margin: -4px 12px 0 0;
+}
+.intro-logo {
+  height: 64px;
+  width: 64px;
+  vertical-align: middle;
+  margin: -8px 18px 0 0;
+}
 .site-nav { line-height: 70px; }
 .site-nav .page-link {
   color: $plum;

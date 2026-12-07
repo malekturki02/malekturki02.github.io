@@ -4,7 +4,7 @@ layout: home
 
 <div class="intro">
   <div class="kicker">IGD301 · Télécom Paris</div>
-  <h1>Malek in Mixed Reality</h1>
+  <h1><img class="intro-logo" src="{{ '/assets/images/ip-paris-icon.png' | relative_url }}" alt="IP Paris">Malek's Mixed Reality Blog</h1>
   <p>A journal of my work in Human-Computer Interaction for Virtual and Augmented Reality: lecture essays, lab experiments and research notes.</p>
   <div class="rule"></div>
 </div>
