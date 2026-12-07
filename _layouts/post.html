@@ -11,7 +11,7 @@ layout: default
         {{ page.date | date: "%b %-d, %Y" }}
       </time>
     </p>
-    <div class="admin-bar admin-only">
+    <div class="admin-bar admin-only" style="display:none">
       <a class="admin-btn" href="https://github.com/{{ site.github_repo }}/edit/main/{{ page.path }}" target="_blank" rel="noopener">Edit</a>
       <a class="admin-btn admin-btn-danger" href="https://github.com/{{ site.github_repo }}/delete/main/{{ page.path }}" target="_blank" rel="noopener">Delete</a>
     </div>
