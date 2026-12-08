@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Lab 2 – Setting up Unity"
+title: "Week 2 – Setting Up Unity"
 date: 2026-12-07 10:00:00 +0100
 categories: lab
 ---
